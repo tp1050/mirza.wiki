@@ -5,3 +5,7 @@ Karen is the Original [KosTopl]. Taban has graduated from being a [KostTopl] and
 -sdfsdf
 --sdfsdf
 
+
+Variable Declartion Policy:
+ catCatCatCat---> e.g  tangentVal | calculatedRisk | calRSK 
+
