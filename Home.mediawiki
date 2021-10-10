@@ -1,14 +1,13 @@
-Karen is the Original [KosTopl]. Taban has graduated from being a [KostTopl] and is now Is [KosMirza]
--ssdf
---sdfsdfsd
----sdfsd
--sdfsdf
---sdfsdf
+Mirza: A libarary of helper functions 
+Anbar:
+A method to create a connection to a DB
+should be able to handle any database such as SQLlite or MYsql etc
+SQL ALCHEMY IS A INSPIRATION 
 
+A method to select
+a method to insert
 
-Variable Declartion Policy:
- catCatCatCat---> e.g  tangentVal | calculatedRisk | calRSK 
+Auth:
+A library to facilitate authentitication 
 
-tEMP dir: Katool
-Temp Var : Doool
-
+NetNoche
